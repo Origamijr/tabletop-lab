@@ -10,10 +10,6 @@ function is_royal_or_glasses(t)
 	return string.find("8JQK", t.value)
 end
 
-function(obj)
-	asdlkfjalsdkjfalskj obj
-end
-
 -- On Turn: Scrap target Royal / Glasses
 Register_action('one-off 1', function(object, player) 
 	return Action:new()
