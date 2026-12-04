@@ -63,6 +63,11 @@ For more information, see the [Docs](/docs/docs.html) (under construction)
 
 ## AI Disclosure
 
+Non-code text and assets are all AI free, and there is no intention to use AI for this purpose.
+
+The majority of functional code and documentation in this repository is coded by hand. The main exceptions are singular functions, and a good amount of web-client code, as I am not comparatively strong in html+js. While vibe coding this project may allow me to finish this project faster, I am fairly invested in the success of this project, so it is imperative I am an authority on the entire codebase (while I am the sole contributor).
+
+Architecture and file structure was planned with the help of AI. I tried experimenting with how best to ethically use llm-coding, and for this project settled on giving the AI full specifications of the project, coding up a rough prototype to test robustness of the framework to minimize possible technical debt, then use the llm to create a sketch-up of what architectural decisions I should strongly consider. LLM-coded prototype is not and will not be committed, and its code is only used referentially with minimal copy/paste. There may exist some vibe coded slop in this repository in intermediate states (like the repository now at time of writing), but those files are for the most part temporary and do not reflect the final codebase.
 
 
 ## Contributing / Contact
