@@ -11,6 +11,8 @@ The intended users for this web client are analog game designers that want any o
 - Tools to assess game balance at scale, via human-human, human-AI, and AI-AI play
 - An interactive archive of mechanics from other games that may be difficult to explore otherwise
 
+Also with the advent of vibe coding, this project can potentially act as a starting point to prompt an LLM with this "small" codebase and a set of rules to automatically implement games for people not so technically savvy.
+
 **THIS PROJECT IS STILL UNDER DEVELOPMENT AND IS NOT READY FOR USE**. *(Ideally, a minimum viable product will be usable mid Summer 2026).* As this is mostly a for-fun side project, but the main ideas in priority are as follows:
 
 Progress:
@@ -41,7 +43,7 @@ As of this moment, this project is CLIENT ONLY, reading data from only static re
 
 Also note that since this application is client only, all of the game state is held by at least one client, making this unsuitable for serious competitive play. I intend to try implementing some major IPs, but I'm somewhat approaching copyright with caution (as I've seen many fanmade digital clients being taken down).
 
-The purpose of this project is to provide an open-source framework for tabletop game simulation with the explicit goal of easing gameplay analysis.
+The purpose of this project is to provide an open-source framework for tabletop game simulation with the explicit goal of easing playtesting and gameplay analysis.
 
 ## Implementation and design choices
 
@@ -59,6 +61,10 @@ For this web client, games are retrieved via loading from a github repository li
 
 For more information, see the [Docs](/docs/docs.html) (under construction)
 
+## AI Disclosure
+
+
+
 ## Contributing / Contact
 
 Feel free to contact me via discord (username: origamijr), or [check out the codebase](https://github.com/Origamijr/tabletop-lab/).
@@ -73,8 +79,8 @@ Card games that can be played with a 52-card deck should hopefully require minim
 | Game | Status | Notes |
 |---|---|---|
 | Cuttle | in progress | First game to implement, as its a nice middle ground complexity to bridge traditional card games and TCGs |
-| Hokm | next priority | Engine should be able to support this game without any additional scripts |
-| Cribbage | next priority | Engine should be able to support this game with only one external script to score hands |
+| Hokm | hopefully | Engine should be able to support this game without any additional scripts |
+| Cribbage | hopefully | Engine should be able to support this game with only one external script to score hands |
 
 ### Trading Card Games
 
@@ -82,13 +88,22 @@ These are what I'm primarily interested in for this framework. I'll probably onl
 
 | Game | Status | Notes |
 |---|---|---|
+| Caster Chronicles | in progress | I know a digital client is in the works, but this is mostly just to experiment |
 | Wixoss | hopefully | rip EN, openbatoru already exists, but still gunna try |
-| Caster Chronicles | hopefully | upcoming TCG. I know a digital client is in the works, but this is mostly just to experiment |
-| [Grand Archive](https://www.gatcg.com/) | maybe | felt table exists, but I wanna have a go at it too |
+| [Grand Archive](https://www.gatcg.com/) | hopefully | felt table exists, but I wanna have a go at it too |
+| [Echoes of Astra](https://echoesofastra.com/) | maybe | Haven't played yet, but seems interesting |
+| [Eikonic](https://www.eikonictcg.com/) | maybe | Haven't played yet, but seems interesting |
 | Vividz | maybe | Seems like an interesting win condition |
+| Legions! | maybe | Intersting timeline mechanic |
 | Build Divide | maybe | I have some cards laying around, wouldn't hurt to try learning |
 | Luck & Logic | maybe | Seems like it crashed on release, and it's rules are really complex, which can make it an interesting digital implementation |
+| Hololive | maybe | Would rather figure out this than Pokemon. Sim exists for this |
+| Cardfight Vanguard | maybe | Still sort of mechanically unique to this day somehow. Sims exist for this |
 | Yu-gi-oh | lmao | EDOPro is already really good, but I would want to maybe push AI scripting to its limits |
+| Pokemon | lmao | probably just archival for proof of concept |
+| MTG | lmao | see above |
+| Riftbound | lmao | see above |
+| One Piece | lmao | see above |
 
 ### Board Games
 
@@ -96,8 +111,13 @@ Hypothetically board games should be doable via this framework as well, though "
 
 | Game | Status | Notes |
 |---|---|---|
+| Go | in progress | classic |
+| Stratego | in progress | classic |
+| Catan | hopefully | classic |
+| Splendor | hopefully | classic |
 | Dominion | maybe | classic modern card game to push limits farther than cuttle |
 | [Re;Act](https://www.brotherminggames.com/react) | maybe | fun game, but no scripted client yet |
+| Blade Rondo | maybe | would be interested the extent this game is "solvable" |
 
 idk the legality of some of the games, but at the very least TCGs I should probably not host card images on github
 
